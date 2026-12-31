@@ -8,13 +8,13 @@ class Sidebar extends HTMLElement {
             <div class="profile" onclick="location.href='/index.html'">
                 <img src="/res/pfp.png" class="pfp">
                 <div class="namething">
-                    <h3 class="username">icedwind</h3>
+                    <h3 class="username">endflora</h3>
                     <h4 class="pronouns">she/her</h4>
                 </div>
             </div>
 
             <div class="links">
-                <a href="https://github.com/icedwind">Github</a>
+                <a href="https://github.com/endflora">Github</a>
                 <a href="https://discord.com/users/901891586814779445">Discord</a>
                 <a href="https://fluxer.com/users/1509961067415994368">Fluxer</a>
             </div>
