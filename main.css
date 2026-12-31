@@ -177,7 +177,7 @@ side-bar {
     border-radius: 50%;
     
     padding: 0.1rem;
-    display: inline-block;
+    display: none;
     width: 3rem;
     height: 3rem;
 
@@ -204,6 +204,9 @@ side-bar {
         justify-content: center;
     }
 
+    .open-button {
+        display: inline-block;
+    }
 }
 
 @media (max-width: 550px) {
