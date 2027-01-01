@@ -24,14 +24,9 @@ class Sidebar extends HTMLElement {
             <div class="sidemain">
                 <div class="sideheader">Projects</div>
                 <ul>
-                    <li>this website</li>
-                    <li>...</li>
-                </ul>
-
-                <div class="sideheader">Undertale Azure</div>
-                <ul>
-                    <li><a href="https://gamejolt.com/games/undertale-azure/988880">GameJolt page</a></li>
-                    <li><a href="https://discord.gg/heuHGJ6TRt">Discord server</a></li>
+                    <li>This website</li>
+                    <li>Undertale Azure</li>
+                    <li><a href="/projects/index.html">All projects</a></li>
                 </ul>
 
                 <div class="sideheader">Blog</div>

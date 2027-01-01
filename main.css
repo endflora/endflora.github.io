@@ -207,10 +207,38 @@ side-bar {
     .open-button {
         display: inline-block;
     }
+
+    .azure-content {
+        flex-flow: column;
+    }
+
+    .azure-logo {
+        display: none;
+    }
 }
 
 @media (max-width: 550px) {
     .main hr {
-        margin: 1rem;
+        margin-left: 1rem;
+        margin-right: 1rem;
     }
+}
+
+/* Projects page */
+.project {
+    background-color: var(--bg2);
+    border-radius: calc(var(--br) / 2);
+    padding: 1rem;
+}
+
+.azure-content {
+    display: flex;
+}
+
+.azure-logo {
+    width: auto;
+    height: 5rem;
+    margin: 1rem;
+
+    margin-left: auto;
 }
